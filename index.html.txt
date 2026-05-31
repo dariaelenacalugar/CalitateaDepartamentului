@@ -1,0 +1,51 @@
+index.html 
+
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Departamentul pentru Asigurarea Calității — ULBS</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Departamentul de Calitate — ULBS</a>
+      <nav class="nav">
+        <a href="about.html">Despre</a>
+        <a href="documents.html">Documente</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>Calitate. Transparență. Îmbunătățire continuă.</h1>
+      <p class="lead">Site modern, accesibil și prietenos pentru toți utilizatorii.</p>
+      <div class="cta-row">
+        <a class="btn" href="documents.html">Vezi documentele</a>
+        <a class="btn ghost" href="about.html">Despre noi</a>
+      </div>
+    </section>
+
+    <section class="container contact" id="contact">
+      <h2>Contact</h2>
+      <p>Serviciul Asigurarea Calității — ULBS<br>
+      Bd. Victoriei nr. 10, Sibiu, 550024<br>
+      Tel: +40-269-21.77.79 (int. 139/148)<br>
+      Email: <a href="mailto:dep.calitate@ulbsibiu.ro">dep.calitate@ulbsibiu.ro</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© ULBS — Departamentul pentru Asigurarea Calității</small>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>

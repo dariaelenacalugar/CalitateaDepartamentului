@@ -1,0 +1,63 @@
+assets/style.css
+
+:root {
+  --accent: #0b66ff;
+  --bg: #f7f8fb;
+  --card: #ffffff;
+  --text: #333;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.site-header {
+  background: white;
+  border-bottom: 1px solid #eee;
+  padding: 12px 0;
+}
+
+.nav a {
+  margin-left: 16px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.btn {
+  background: var(--accent);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 6px;
+}
+
+.btn.ghost {
+  background: transparent;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+}
+
+.site-footer {
+  border-top: 1px solid #eee;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}

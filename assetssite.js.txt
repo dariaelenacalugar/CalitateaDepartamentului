@@ -1,0 +1,5 @@
+assets/site.js
+
+document.addEventListener("DOMContentLoaded", () => {
+  console.log("Site-ul de calitate este gata!");
+});
